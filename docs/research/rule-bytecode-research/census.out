@@ -1,0 +1,25 @@
+rx operator instances: 320  unique: 297  negated(non-multiline): 16  byte-path: 10
+regex::Regex::new for all instances: 888.6 ms; heap held: 16.78 MiB
+heap held after warm-up searches (lazy-DFA caches): 25.55 MiB
+dense DFA builds (limit 64 MiB each, unminimized): wall 61.4 s
+unique text patterns: 287  built: 264  failed (over limit): 23
+sum of single-thread build time for the ones that built: 57.6 s
+budget_per_pattern	patterns_fitting	cum_dense_MiB	cum_sparse_MiB
+16KiB	127	0.71	0.28
+64KiB	180	2.37	0.87
+256KiB	215	6.98	2.39
+1024KiB	235	18.08	6.20
+4096KiB	250	50.05	20.80
+16384KiB	261	151.70	64.01
+65536KiB	264	237.13	98.35
+any	264	237.13	98.35
+budget 256 KiB: 236 of 320 instances covered; validated from_bytes for all: 2.0 ms (regex compile of the same instances: 180.0 ms); bytes: 7.2 MiB
+  all covered instances over 10 short values: regex 312175 ns, dense DFA 121758 ns, ratio 0.39
+  all covered instances over one 2 KiB prose value: regex 558124 ns, dense DFA 627109 ns, ratio 1.12
+budget 1024 KiB: 257 of 320 instances covered; validated from_bytes for all: 6.8 ms (regex compile of the same instances: 242.4 ms); bytes: 18.9 MiB
+  all covered instances over 10 short values: regex 182241 ns, dense DFA 121003 ns, ratio 0.66
+  all covered instances over one 2 KiB prose value: regex 544356 ns, dense DFA 677968 ns, ratio 1.25
+budget 4096 KiB: 272 of 320 instances covered; validated from_bytes for all: 13.4 ms (regex compile of the same instances: 459.8 ms); bytes: 50.9 MiB
+  all covered instances over 10 short values: regex 198813 ns, dense DFA 133268 ns, ratio 0.67
+  all covered instances over one 2 KiB prose value: regex 533483 ns, dense DFA 643398 ns, ratio 1.21
+census wall 63.61s maxrss 1149756KB

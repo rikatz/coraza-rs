@@ -1,0 +1,23 @@
+[package]
+name = "rxexp"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[workspace]
+
+[dependencies]
+coraza = { path = "../../../../coraza" }
+regex = "=1.13.2"
+# Data-plane shape: deserialize and search only. `dfa-build` must stay off for the
+# engine runs, because it also switches the stock `regex` meta engine to full DFAs
+# for small patterns, which the production build does not do.
+regex-automata = { version = "=0.4.19", default-features = false, features = ["std", "dfa-search"] }
+
+[features]
+# Control-plane shape: adds the DFA builder for the `census` subcommand only.
+census = ["regex-automata/dfa-build"]
+
+[profile.release]
+overflow-checks = true
+debug = "line-tables-only"

@@ -1,0 +1,65 @@
+# V8 (node v22.23.1, --no-turbo-fast-api-calls) cold load PL1: variant budget rep instructions task_clock_ms in_process_line
+load	none	0	1	509516379	235.03	
+load	builtin	0	1	5386603357	1223.04	builtin load_wall_ms 1549.0 regex_new_ms 0.0 dfa_from_bytes_ms 0.0 rules 660
+load	regex	0	1	5372120286	1248.82	regex load_wall_ms 1612.5 regex_new_ms 1194.9 dfa_from_bytes_ms 0.0 rules 660
+load	dfa	1048576	1	4676829979	1115.83	dfa load_wall_ms 1399.2 regex_new_ms 758.6 dfa_from_bytes_ms 19.1 rules 660
+load	dfa	4194304	1	4349178248	1062.49	dfa load_wall_ms 1266.3 regex_new_ms 573.2 dfa_from_bytes_ms 31.5 rules 660
+load	none	0	2	506590326	169.83	
+load	builtin	0	2	5381448490	1362.61	builtin load_wall_ms 1819.0 regex_new_ms 0.0 dfa_from_bytes_ms 0.0 rules 660
+load	regex	0	2	5373171180	1364.35	regex load_wall_ms 1755.5 regex_new_ms 1267.1 dfa_from_bytes_ms 0.0 rules 660
+load	dfa	1048576	2	4692947239	1255.35	dfa load_wall_ms 1597.1 regex_new_ms 916.9 dfa_from_bytes_ms 36.2 rules 660
+load	dfa	4194304	2	4333514166	1173.77	dfa load_wall_ms 1437.5 regex_new_ms 654.2 dfa_from_bytes_ms 41.3 rules 660
+load	none	0	3	513877879	257.11	
+load	builtin	0	3	5382624037	1363.84	builtin load_wall_ms 1780.3 regex_new_ms 0.0 dfa_from_bytes_ms 0.0 rules 660
+load	regex	0	3	5373984750	1415.06	regex load_wall_ms 1821.6 regex_new_ms 1304.7 dfa_from_bytes_ms 0.0 rules 660
+load	dfa	1048576	3	4682099982	1270.36	dfa load_wall_ms 1629.0 regex_new_ms 933.9 dfa_from_bytes_ms 20.8 rules 660
+load	dfa	4194304	3	4348220350	1163.69	dfa load_wall_ms 1416.1 regex_new_ms 664.0 dfa_from_bytes_ms 63.5 rules 660
+# requests: pl scenario config n rep instructions task_clock_ms in_process_line
+req	1	benign	builtin	0	1	5948496138	1483.42	
+req	1	benign	builtin	0	2	5968473138	1500.30	
+req	1	benign	builtin	100	1	8603746031	2092.25	builtin benign wall_us_per_request 10161.8
+req	1	benign	builtin	100	2	8613980739	2139.71	builtin benign wall_us_per_request 10836.7
+req	1	benign	regex	0	1	6207450828	1523.11	
+req	1	benign	regex	0	2	6200393180	1573.62	
+req	1	benign	regex	100	1	8834321910	2188.31	regex benign wall_us_per_request 10563.6
+req	1	benign	regex	100	2	8849588820	2216.02	regex benign wall_us_per_request 10133.0
+req	1	benign	dfa	0	1	6197730530	1619.47	
+req	1	benign	dfa	0	2	6197194921	1600.64	
+req	1	benign	dfa	100	1	8701937473	2146.46	dfa benign wall_us_per_request 9671.3
+req	1	benign	dfa	100	2	8681466631	2212.92	dfa benign wall_us_per_request 9804.3
+req	1	benign	ceiling	0	1	6190387457	1668.37	
+req	1	benign	ceiling	0	2	6185370400	1489.30	
+req	1	benign	ceiling	100	1	8443162830	2003.92	ceiling benign wall_us_per_request 8511.4
+req	1	benign	ceiling	100	2	8455358183	2095.26	ceiling benign wall_us_per_request 8650.0
+req	1	prose	builtin	0	1	6055171256	1216.39	
+req	1	prose	builtin	0	2	6045245832	1309.85	
+req	1	prose	builtin	100	1	10334544353	2436.31	builtin prose wall_us_per_request 14905.6
+req	1	prose	builtin	100	2	10336062523	2464.41	builtin prose wall_us_per_request 15017.1
+req	1	prose	regex	0	1	6354774392	1707.52	
+req	1	prose	regex	0	2	6349428583	1690.95	
+req	1	prose	regex	100	1	10570454896	2475.25	regex prose wall_us_per_request 14410.2
+req	1	prose	regex	100	2	10570386033	2336.53	regex prose wall_us_per_request 13147.1
+req	1	prose	dfa	0	1	6350552674	1504.66	
+req	1	prose	dfa	0	2	6374248429	1550.43	
+req	1	prose	dfa	100	1	10340532899	2385.98	dfa prose wall_us_per_request 13598.4
+req	1	prose	dfa	100	2	10334026145	2305.25	dfa prose wall_us_per_request 12051.0
+req	1	prose	ceiling	0	1	6326386513	1437.64	
+req	1	prose	ceiling	0	2	6318974941	1542.26	
+req	1	prose	ceiling	100	1	9821405771	1220.26	ceiling prose wall_us_per_request 5630.1
+req	1	prose	ceiling	100	2	9806795982	1080.18	ceiling prose wall_us_per_request 5340.4
+req	1	attack	builtin	0	1	5993195939	727.97	
+req	1	attack	builtin	0	2	5985575518	728.38	
+req	1	attack	builtin	100	1	9107245526	1745.69	builtin attack wall_us_per_request 12693.9
+req	1	attack	builtin	100	2	9111217470	2303.91	builtin attack wall_us_per_request 13324.8
+req	1	attack	regex	0	1	6264840029	1490.53	
+req	1	attack	regex	0	2	6268196253	1723.22	
+req	1	attack	regex	100	1	9346202161	2379.14	regex attack wall_us_per_request 12692.9
+req	1	attack	regex	100	2	9342166610	2403.99	regex attack wall_us_per_request 12732.9
+req	1	attack	dfa	0	1	6256481118	1619.62	
+req	1	attack	dfa	0	2	6259800491	1445.72	
+req	1	attack	dfa	100	1	9172726174	1863.50	dfa attack wall_us_per_request 9971.4
+req	1	attack	dfa	100	2	9185615731	1965.31	dfa attack wall_us_per_request 10052.5
+req	1	attack	ceiling	0	1	6259058509	1442.35	
+req	1	attack	ceiling	0	2	6240081225	1490.58	
+req	1	attack	ceiling	100	1	8912997269	2101.37	ceiling attack wall_us_per_request 9828.1
+req	1	attack	ceiling	100	2	8912891291	2082.93	ceiling attack wall_us_per_request 9541.6

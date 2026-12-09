@@ -1,0 +1,176 @@
+# cold load, fresh process, PL1: variant budget rep instructions task_clock_ms
+load	none	0	1	666811	2.64
+load	builtin	0	1	2020394055	456.00
+load	regex	0	1	2006234563	454.03
+load	dfa	262144	1	1754594721	446.99
+load	dfa	1048576	1	1655870753	443.45
+load	dfa	4194304	1	1320190476	378.89
+load	none	0	2	666438	2.58
+load	builtin	0	2	2019887903	493.41
+load	regex	0	2	2006157369	496.98
+load	dfa	262144	2	1753632207	428.60
+load	dfa	1048576	2	1655856965	431.30
+load	dfa	4194304	2	1320113132	386.38
+load	none	0	3	666565	2.66
+load	builtin	0	3	2020308034	467.51
+load	regex	0	3	2006136328	463.30
+load	dfa	262144	3	1753836902	437.18
+load	dfa	1048576	3	1656012599	420.06
+load	dfa	4194304	3	1320486438	379.18
+load	none	0	4	666726	2.87
+load	builtin	0	4	2020052785	473.07
+load	regex	0	4	2006336181	490.75
+load	dfa	262144	4	1753854935	449.60
+load	dfa	1048576	4	1655989892	415.23
+load	dfa	4194304	4	1320258422	371.30
+load	none	0	5	666508	2.90
+load	builtin	0	5	2020196604	460.33
+load	regex	0	5	2006453991	464.11
+load	dfa	262144	5	1753714513	425.11
+load	dfa	1048576	5	1656103249	412.98
+load	dfa	4194304	5	1320284926	369.06
+# requests: pl scenario config n rep instructions task_clock_ms
+req	1	benign	builtin	0	1	2062358298	464.75
+req	1	benign	builtin	0	2	2062686512	431.68
+req	1	benign	builtin	0	3	2062706636	430.04
+req	1	benign	builtin	200	1	4200074339	859.34
+req	1	benign	builtin	200	2	4198017718	762.37
+req	1	benign	builtin	200	3	4199913253	967.77
+req	1	benign	regex	0	1	2104168681	485.29
+req	1	benign	regex	0	2	2103980913	501.77
+req	1	benign	regex	0	3	2104182527	520.37
+req	1	benign	regex	200	1	4217927555	1074.24
+req	1	benign	regex	200	2	4216840701	1062.28
+req	1	benign	regex	200	3	4217403449	1054.94
+req	1	benign	dfa	0	1	2102873663	478.04
+req	1	benign	dfa	0	2	2103284998	479.05
+req	1	benign	dfa	0	3	2102510990	491.21
+req	1	benign	dfa	200	1	4158753885	992.94
+req	1	benign	dfa	200	2	4158593791	988.36
+req	1	benign	dfa	200	3	4158963328	898.79
+req	1	benign	ceiling	0	1	2099231701	410.73
+req	1	benign	ceiling	0	2	2099486077	373.20
+req	1	benign	ceiling	0	3	2098705389	386.96
+req	1	benign	ceiling	200	1	3895397881	811.02
+req	1	benign	ceiling	200	2	3893633343	892.39
+req	1	benign	ceiling	200	3	3893750588	915.35
+req	1	prose	builtin	0	1	2088614774	460.43
+req	1	prose	builtin	0	2	2089219888	497.41
+req	1	prose	builtin	0	3	2088440948	460.80
+req	1	prose	builtin	200	1	5818486625	1247.96
+req	1	prose	builtin	200	2	5818404844	1232.28
+req	1	prose	builtin	200	3	5818532753	1070.96
+req	1	prose	regex	0	1	2139913561	378.34
+req	1	prose	regex	0	2	2140068856	373.45
+req	1	prose	regex	0	3	2140019274	376.83
+req	1	prose	regex	200	1	5847071767	1232.16
+req	1	prose	regex	200	2	5846714544	1314.10
+req	1	prose	regex	200	3	5845981257	1359.25
+req	1	prose	dfa	0	1	2139314332	553.03
+req	1	prose	dfa	0	2	2138592291	555.75
+req	1	prose	dfa	0	3	2138975934	548.05
+req	1	prose	dfa	200	1	5792640807	1322.03
+req	1	prose	dfa	200	2	5791926795	1283.02
+req	1	prose	dfa	200	3	5790934873	1077.09
+req	1	prose	ceiling	0	1	2131875553	380.77
+req	1	prose	ceiling	0	2	2131741365	394.86
+req	1	prose	ceiling	0	3	2131525986	357.80
+req	1	prose	ceiling	200	1	5289505244	1045.32
+req	1	prose	ceiling	200	2	5289688491	1106.15
+req	1	prose	ceiling	200	3	5288735639	1120.73
+req	1	attack	builtin	0	1	2072901563	466.78
+req	1	attack	builtin	0	2	2073213475	447.14
+req	1	attack	builtin	0	3	2073333731	473.13
+req	1	attack	builtin	200	1	4671818525	1118.99
+req	1	attack	builtin	200	2	4671925329	1026.83
+req	1	attack	builtin	200	3	4671952328	862.63
+req	1	attack	regex	0	1	2117091194	374.02
+req	1	attack	regex	0	2	2116545265	420.68
+req	1	attack	regex	0	3	2117142380	530.60
+req	1	attack	regex	200	1	4687569174	1252.63
+req	1	attack	regex	200	2	4688374535	1217.21
+req	1	attack	regex	200	3	4688903638	1174.14
+req	1	attack	dfa	0	1	2115251211	501.12
+req	1	attack	dfa	0	2	2116028020	491.19
+req	1	attack	dfa	0	3	2115902365	491.32
+req	1	attack	dfa	200	1	4612146591	1119.03
+req	1	attack	dfa	200	2	4612235599	1148.73
+req	1	attack	dfa	200	3	4611665484	1140.25
+req	1	attack	ceiling	0	1	2111562810	494.89
+req	1	attack	ceiling	0	2	2111701423	488.86
+req	1	attack	ceiling	0	3	2111969734	503.70
+req	1	attack	ceiling	200	1	4307728777	1004.12
+req	1	attack	ceiling	200	2	4307489572	1016.20
+req	1	attack	ceiling	200	3	4308570592	981.77
+req	4	benign	builtin	0	1	2099531290	455.78
+req	4	benign	builtin	0	2	2099316054	453.33
+req	4	benign	builtin	0	3	2099306862	448.98
+req	4	benign	builtin	200	1	5619796825	1371.09
+req	4	benign	builtin	200	2	5621332074	1421.65
+req	4	benign	builtin	200	3	5620783349	1397.95
+req	4	benign	regex	0	1	2148788184	529.75
+req	4	benign	regex	0	2	2148320342	496.64
+req	4	benign	regex	0	3	2148890482	494.50
+req	4	benign	regex	200	1	5624831690	1376.16
+req	4	benign	regex	200	2	5625960016	1381.02
+req	4	benign	regex	200	3	5625350606	1429.76
+req	4	benign	dfa	0	1	2147027502	521.29
+req	4	benign	dfa	0	2	2147076180	498.90
+req	4	benign	dfa	0	3	2146750857	500.20
+req	4	benign	dfa	200	1	5509075206	1407.92
+req	4	benign	dfa	200	2	5508530772	1392.57
+req	4	benign	dfa	200	3	5508652886	1386.29
+req	4	benign	ceiling	0	1	2139681040	521.27
+req	4	benign	ceiling	0	2	2139613378	545.14
+req	4	benign	ceiling	0	3	2139596422	545.43
+req	4	benign	ceiling	200	1	5001871556	1217.10
+req	4	benign	ceiling	200	2	5003955209	1213.48
+req	4	benign	ceiling	200	3	5000383592	1150.27
+req	4	prose	builtin	0	1	2147385390	494.70
+req	4	prose	builtin	0	2	2147231145	497.87
+req	4	prose	builtin	0	3	2147233472	493.53
+req	4	prose	builtin	200	1	8345790855	1837.54
+req	4	prose	builtin	200	2	8344740768	1836.67
+req	4	prose	builtin	200	3	8346223602	1786.76
+req	4	prose	regex	0	1	2213326514	500.19
+req	4	prose	regex	0	2	2213310417	530.69
+req	4	prose	regex	0	3	2213556911	521.81
+req	4	prose	regex	200	1	8363930421	1865.71
+req	4	prose	regex	200	2	8369095958	1923.88
+req	4	prose	regex	200	3	8367082140	1895.45
+req	4	prose	dfa	0	1	2212716196	535.37
+req	4	prose	dfa	0	2	2212746175	539.03
+req	4	prose	dfa	0	3	2213089284	539.50
+req	4	prose	dfa	200	1	8301864807	1906.96
+req	4	prose	dfa	200	2	8302438721	1875.91
+req	4	prose	dfa	200	3	8303757633	1858.17
+req	4	prose	ceiling	0	1	2197767668	541.55
+req	4	prose	ceiling	0	2	2197596630	530.42
+req	4	prose	ceiling	0	3	2198229570	531.84
+req	4	prose	ceiling	200	1	7316528650	1512.66
+req	4	prose	ceiling	200	2	7317130656	1526.09
+req	4	prose	ceiling	200	3	7317289234	1479.00
+req	4	attack	builtin	0	1	2127445603	482.37
+req	4	attack	builtin	0	2	2127281105	486.25
+req	4	attack	builtin	0	3	2127252077	472.92
+req	4	attack	builtin	200	1	6565113422	1603.35
+req	4	attack	builtin	200	2	6565030709	1590.00
+req	4	attack	builtin	200	3	6566110764	1656.78
+req	4	attack	regex	0	1	2181626261	571.53
+req	4	attack	regex	0	2	2181626807	561.17
+req	4	attack	regex	0	3	2181940083	561.91
+req	4	attack	regex	200	1	6572677512	1754.32
+req	4	attack	regex	200	2	6575423505	1718.47
+req	4	attack	regex	200	3	6571892515	1720.82
+req	4	attack	dfa	0	1	2179577862	525.57
+req	4	attack	dfa	0	2	2179594159	530.58
+req	4	attack	dfa	0	3	2178872250	522.60
+req	4	attack	dfa	200	1	6426823491	1611.84
+req	4	attack	dfa	200	2	6426277548	1617.77
+req	4	attack	dfa	200	3	6426643375	1642.34
+req	4	attack	ceiling	0	1	2171793785	537.93
+req	4	attack	ceiling	0	2	2171190707	539.42
+req	4	attack	ceiling	0	3	2171576249	527.94
+req	4	attack	ceiling	200	1	5902069961	1457.13
+req	4	attack	ceiling	200	2	5903252539	1515.38
+req	4	attack	ceiling	200	3	5903563152	1482.72

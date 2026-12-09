@@ -1,0 +1,24 @@
+steady state only (last 75% of a 6 s run), built-in @rx, PL1 benign 10-arg POST, share of user instructions
+   26.5%  rule/transaction/collection machinery
+   24.9%  heap allocation
+   19.2%  transformations (incl. lowercase)
+    7.0%  regex crates (search, captures, pools)
+    6.4%  libc memcpy/memmove/memcmp
+    4.2%  coraza @rx glue (RegexText, Rx::evaluate)
+    3.9%  core::str::from_utf8 (regex text + transformations)
+    2.5%  aho-corasick (@pm)
+    2.3%  other operators
+    1.0%  memchr
+    0.8%  hashing
+    0.6%  other
+    0.5%  libperfusion
+  (99.9% classified)
+top regex-crate symbols:
+   1.28%  regex_automata::hybrid::search::find_fwd                                                                      
+   1.27%  <regex_automata::meta::regex::Regex>::search_slots                                                            
+   1.00%  <regex_automata::meta::regex::Regex>::create_captures                                                         
+   0.77%  <regex_automata::util::captures::Captures>::all                                                               
+   0.65%  <regex_automata::meta::strategy::Core as regex_automata::meta::strategy::Strategy>::search_slots              
+   0.26%  regex_automata::dfa::search::find_fwd::<&regex_automata::dfa::dense::DFA<alloc::vec::Vec<u32>>>               
+   0.25%  <regex_automata::meta::strategy::Core as regex_automata::meta::strategy::Strategy>::group_info                
+   0.20%  <regex_automata::util::prefilter::teddy::Teddy as regex_automata::util::prefilter::PrefilterI>::find          

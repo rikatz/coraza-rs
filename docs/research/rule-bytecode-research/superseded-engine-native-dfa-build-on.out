@@ -1,0 +1,58 @@
+== engine: PL1, DFA budget 1024 KiB per pattern ==
+load built-in @rx: median 557.6 ms [487.4-572.7]
+  heap held by the built-in WAF: 30.8 MiB
+load wrapper, regex compiled at load: median 510.9 ms [394.4-652.9]
+  of which regex::Regex::new: 387.1 ms per load
+load wrapper, DFA from_bytes at load, regex lazy: median 400.0 ms [380.8-444.7]
+  of which DFA::from_bytes (validating): 6.4 ms, regex::Regex::new for uncovered patterns: 283.4 ms per load
+rx instances: 320  with DFA: 257
+-- benign 10 args: body 188 B; matched rules 62; interruption None
+   @rx calls 3263  bytes scanned 25785  calls with a DFA 2564  regex hits 21  DFA/regex verdict mismatches 0
+   verdict identical to built-in in every mode: true
+   built-in @rx               2776.9 us/request [2646.3-3394.0]  x1.000 of built-in
+   wrapper+regex              2830.6 us/request [2739.9-3886.4]  x1.019 of built-in
+   wrapper+DFA                2878.6 us/request [2605.1-3573.9]  x1.037 of built-in
+   ceiling (misses free)      2153.9 us/request [2120.1-2318.5]  x0.776 of built-in
+-- benign + 2 KiB prose arg: body 2337 B; matched rules 62; interruption None
+   @rx calls 3443  bytes scanned 219825  calls with a DFA 2704  regex hits 21  DFA/regex verdict mismatches 0
+   verdict identical to built-in in every mode: true
+   built-in @rx               7040.7 us/request [3938.6-12092.2]  x1.000 of built-in
+   wrapper+regex             10192.5 us/request [4180.8-12267.2]  x1.448 of built-in
+   wrapper+DFA               10114.4 us/request [4031.5-11916.8]  x1.437 of built-in
+   ceiling (misses free)      3430.6 us/request [3235.4-8822.5]  x0.487 of built-in
+-- attack args: body 366 B; matched rules 71; interruption Some((949110, 403))
+   @rx calls 3972  bytes scanned 37797  calls with a DFA 3113  regex hits 26  DFA/regex verdict mismatches 0
+   verdict identical to built-in in every mode: true
+   built-in @rx               3429.7 us/request [3387.5-5402.2]  x1.000 of built-in
+   wrapper+regex              3532.5 us/request [3392.9-10167.0]  x1.030 of built-in
+   wrapper+DFA                3286.9 us/request [3165.8-8940.0]  x0.958 of built-in
+   ceiling (misses free)      2773.8 us/request [2670.2-6060.6]  x0.809 of built-in
+== engine: PL4, DFA budget 1024 KiB per pattern ==
+load built-in @rx: median 398.5 ms [390.1-454.1]
+  heap held by the built-in WAF: 30.8 MiB
+load wrapper, regex compiled at load: median 423.1 ms [402.3-487.2]
+  of which regex::Regex::new: 343.2 ms per load
+load wrapper, DFA from_bytes at load, regex lazy: median 385.6 ms [358.5-386.9]
+  of which DFA::from_bytes (validating): 5.0 ms, regex::Regex::new for uncovered patterns: 255.6 ms per load
+rx instances: 320  with DFA: 257
+-- benign 10 args: body 188 B; matched rules 48; interruption Some((949110, 403))
+   @rx calls 6248  bytes scanned 49421  calls with a DFA 4532  regex hits 52  DFA/regex verdict mismatches 0
+   verdict identical to built-in in every mode: true
+   built-in @rx               7311.1 us/request [4495.5-8343.5]  x1.000 of built-in
+   wrapper+regex              6711.7 us/request [5039.3-8812.3]  x0.918 of built-in
+   wrapper+DFA                5696.3 us/request [4916.9-8955.9]  x0.779 of built-in
+   ceiling (misses free)      4696.2 us/request [3737.1-6581.1]  x0.642 of built-in
+-- benign + 2 KiB prose arg: body 2337 B; matched rules 51; interruption Some((949110, 403))
+   @rx calls 6597  bytes scanned 432467  calls with a DFA 4783  regex hits 57  DFA/regex verdict mismatches 0
+   verdict identical to built-in in every mode: true
+   built-in @rx               6959.0 us/request [6719.3-7774.4]  x1.000 of built-in
+   wrapper+regex              7034.9 us/request [6713.1-8824.3]  x1.011 of built-in
+   wrapper+DFA                6852.8 us/request [6703.9-6980.0]  x0.985 of built-in
+   ceiling (misses free)      5220.1 us/request [5089.9-6443.4]  x0.750 of built-in
+-- attack args: body 366 B; matched rules 76; interruption Some((949110, 403))
+   @rx calls 7632  bytes scanned 73374  calls with a DFA 5524  regex hits 85  DFA/regex verdict mismatches 0
+   verdict identical to built-in in every mode: true
+   built-in @rx               5972.6 us/request [5770.3-7806.5]  x1.000 of built-in
+   wrapper+regex              6330.8 us/request [5955.2-8874.7]  x1.060 of built-in
+   wrapper+DFA                6023.7 us/request [5475.4-7491.5]  x1.009 of built-in
+   ceiling (misses free)      4893.1 us/request [4538.5-5443.1]  x0.819 of built-in

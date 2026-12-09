@@ -1,0 +1,12 @@
+== engine: PL1, DFA budget 1024 KiB per pattern ==
+load built-in @rx: median 201.6 ms [188.9-211.9]
+  heap held by the built-in WAF: 29.9 MiB
+load wrapper, regex compiled at load: median 199.1 ms [184.0-257.2]
+  of which regex::Regex::new: 160.5 ms per load
+load wrapper, DFA from_bytes at load, regex lazy: median 178.2 ms [175.0-199.3]
+  of which DFA::from_bytes (validating): 2.5 ms, regex::Regex::new for uncovered patterns: 118.8 ms per load
+rx instances: 320  with DFA: 257
+-- benign 10 args: body 188 B; matched rules 62; interruption None
+   @rx calls 3263  bytes scanned 25785  calls with a DFA 2564  regex hits 21  DFA/regex verdict mismatches 0
+   verdict identical to built-in in every mode: true
+   built-in @rx               1084.2 us/request [984.1-1127.7]  x1.000 of built-in
